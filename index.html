@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styless.css">
+    <style>
+        h1{
+            color: red;
+        }
+        p{
+            font-size: 25px;
+        }
+        li{
+            font-size: 25px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>This is a intro to DOM</h1>
+        <h3>Dom => Document Object Model</h3>
+        <p>This structures the html document into a tree form object. In that way, the tags and other elements of the html file can be accessed by javaScript.</p>
+
+        <ul>
+            <li>connecting JavaScript</li>
+            <li id="accessLi">Access html elements by javascript</li>
+            <li>JavaScript shows on console section of inspect part</li>
+            
+        </ul>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae, nostrum facere commodi magni error exercitationem veniam suscipit labore quo fugiat adipisci ducimus quisquam quae possimus amet ab sit corporis officiis.</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat architecto illo pariatur natus, in rerum, cumque nulla est delectus corporis vel possimus iusto vitae sunt numquam? Eos provident alias amet qui deleniti quae pariatur. Enim doloremque quis provident velit vero.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro corporis cupiditate facere eligendi, sit quaerat natus eaque commodi repudiandae laborum excepturi id saepe. Consequatur illo quibusdam itaque necessitatibus quos quis esse repellendus atque velit ipsa, dolor minima odio magni maxime quasi aliquam tempora assumenda maiores excepturi non dolore! Recusandae, autem.</p>
+
+       <section>
+        <h1>Places I love to visit</h1>
+        <ul>
+            <li class="place">Cox's Bazar</li>
+            <li>Rangamati</li>
+            <li class="place">Bandarban</li>
+            <li>Kaptai Lake</li>
+            <li class="place">Adhunagar</li>
+        </ul>
+       </section>
+    </main>
+    <script>
+        console.log('Hello to DOM');
+        console.log('first time understanding DOM');
+        // console.log(document);
+
+        const allparagraphs = document.getElementsByTagName('p');
+        for(const para of allparagraphs){
+            // console.log(para);
+        }
+
+        for(const para of allparagraphs){
+            // console.log(para.innerText);
+        }
+
+        const allListItems = document.getElementsByTagName('li');
+        for(const list of allListItems){
+            // console.log(list.innerHTML);
+        }
+
+        // for specific tag or element(by id)
+
+        const listItem = document.getElementById('accessLi');
+        // console.log(listItem);
+        console.log(listItem.innerText);
+
+        // To change the text of the item or ID
+
+        listItem.innerText = 'Access and Change if wanted by javaScript';
+
+
+        // get some specific items or tags by javaScript(by class)
+
+        const visitPlace = document.getElementsByClassName('place');
+        console.log(visitPlace);
+        let addPart = '';
+        for(const places of visitPlace){
+            let addSentence = places.innerText + ',I have been there';
+            console.log(addSentence);
+        }
+
+
+    </script>
+</body>
+</html>
