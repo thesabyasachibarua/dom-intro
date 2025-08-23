@@ -1,3 +1,11 @@
 h3{
     color: aqua;
 }
+
+.section-style{
+    background-color: rgb(54, 231, 217);
+    border: 5px solid blue;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 25px;
+}

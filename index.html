@@ -19,24 +19,29 @@
     </style>
 </head>
 <body>
-    <main>
+    <main id="main-container">
+        <section class="visiting">
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae, nostrum facere commodi magni error exercitationem veniam suscipit labore quo fugiat adipisci ducimus quisquam quae possimus amet ab sit corporis officiis.</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat architecto illo pariatur natus, in rerum, cumque nulla est delectus corporis vel possimus iusto vitae sunt numquam? Eos provident alias amet qui deleniti quae pariatur. Enim doloremque quis provident velit vero.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro corporis cupiditate facere eligendi, sit quaerat natus eaque commodi repudiandae laborum excepturi id saepe. Consequatur illo quibusdam itaque necessitatibus quos quis esse repellendus atque velit ipsa, dolor minima odio magni maxime quasi aliquam tempora assumenda maiores excepturi non dolore! Recusandae, autem.</p>
+         </section>
+
+         <section class="visiting">
         <h1>This is a intro to DOM</h1>
         <h3>Dom => Document Object Model</h3>
         <p>This structures the html document into a tree form object. In that way, the tags and other elements of the html file can be accessed by javaScript.</p>
 
-        <ul>
+        <ul class="js" id="dom-js">
             <li>connecting JavaScript</li>
             <li id="accessLi">Access html elements by javascript</li>
-            <li>JavaScript shows on console section of inspect part</li>
+            <li>JavaScript <span>shows on</span>console section of inspect part</li>
             
         </ul>
-        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae, nostrum facere commodi magni error exercitationem veniam suscipit labore quo fugiat adipisci ducimus quisquam quae possimus amet ab sit corporis officiis.</p>
-        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat architecto illo pariatur natus, in rerum, cumque nulla est delectus corporis vel possimus iusto vitae sunt numquam? Eos provident alias amet qui deleniti quae pariatur. Enim doloremque quis provident velit vero.</p>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro corporis cupiditate facere eligendi, sit quaerat natus eaque commodi repudiandae laborum excepturi id saepe. Consequatur illo quibusdam itaque necessitatibus quos quis esse repellendus atque velit ipsa, dolor minima odio magni maxime quasi aliquam tempora assumenda maiores excepturi non dolore! Recusandae, autem.</p>
+        </section>
 
-       <section>
+       <section class="visiting">
         <h1>Places I love to visit</h1>
-        <ul>
+        <ul id="place-visit">
             <li class="place">Cox's Bazar</li>
             <li>Rangamati</li>
             <li class="place">Bandarban</li>
@@ -46,8 +51,8 @@
        </section>
     </main>
     <script>
-        console.log('Hello to DOM');
-        console.log('first time understanding DOM');
+        // console.log('Hello to DOM');
+        // console.log('first time understanding DOM');
         // console.log(document);
 
         const allparagraphs = document.getElementsByTagName('p');
@@ -68,7 +73,7 @@
 
         const listItem = document.getElementById('accessLi');
         // console.log(listItem);
-        console.log(listItem.innerText);
+        // console.log(listItem.innerText);
 
         // To change the text of the item or ID
 
@@ -81,11 +86,34 @@
         console.log(visitPlace);
         let addPart = '';
         for(const places of visitPlace){
-            let addSentence = places.innerText + ',I have been there';
-            console.log(addSentence);
+            // let addSentence = places.innerText + ',I have been there';
+            places.innerText = places.innerText + ',I have been there';
+            // console.log(places);
         }
+
+        const sequenceFind = document.querySelectorAll('.visiting .place');
+        for(const visit of sequenceFind){
+            // console.log(visit);
+            // visit.style.backgroundColor = 'red';
+        }
+
+        const sefind = document.querySelector('.visiting .place');
+        // console.log(sefind.innerText);
+
+
+        // const sectionStyle = document.querySelectorAll('.visiting');
+        // console.log(sectionStyle);
+
+        // for(const section of sectionStyle){
+        //     console.log(section);
+        //     section.style.backgroundColo
+
+            
+        // }
 
 
     </script>
+    <script src="script.js"></script>
+    <script src="/append.js"></script>
 </body>
 </html>
